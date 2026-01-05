@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>View PDF</title>
+    <style>
+        body {
+            font-family: Arial;
+            text-align: center;
+            margin-top: 40px;
+        }
+        button {
+            padding: 10px 20px;
+            font-size: 16px;
+            cursor: pointer;
+        }
+        iframe {
+            width: 80%;
+            height: 500px;
+            margin-top: 20px;
+            display: none;
+        }
+    </style>
+</head>
+<body>
+
+<h2>Click to View PDF</h2>
+
+<button onclick="showPDF()">Get PDF</button>
+
+<br>
+
+<iframe id="pdfViewer"></iframe>
+
+<script>
+function showPDF() {
+    document.getElementById("pdfViewer").src = "sample.pdf";
+    document.getElementById("pdfViewer").style.display = "block";
+}
+</script>
+
+</body>
+</html>
